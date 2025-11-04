@@ -5,7 +5,8 @@ pipeline {
         stage('Clone Repository') {
             steps {
                 echo 'Cloning repository...'
-                git 'https://github.com/jemmiii/jenkins-python-ci-cd.git'
+                git branch: 'main', url: 'https://github.com/jemmiii/jenkins-python-ci-cd.git'
+
             }
         }
 
